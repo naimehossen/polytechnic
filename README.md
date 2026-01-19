@@ -4,8 +4,8 @@ Delta Polytechnic Institute - Landing Page
 🌐 লাইভ ডেমো
 https://polytechnic-lapa.onrender.com/
 
-📸 স্ক্রিনশট
-https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80
+Github code
+https://github.com/naimehossen/polytechnic
 
 ✨ বৈশিষ্ট্যসমূহ
 🎯 মূল বৈশিষ্ট্য
